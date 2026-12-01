@@ -27,8 +27,12 @@ SECRET_KEY = 'django-insecure-s6o0(xuq%a4bozg%8ud3veq7^=w7x&xn%gts@-tre!74m(fyk9
 DEBUG = True
 
 ALLOWED_HOSTS = [
+    'ai-emergency-response-hospital.onrender.com',
     'localhost',
     '127.0.0.1',
+]
+CSRF_TRUSTED_ORIGINS = [
+    'https://ai-emergency-response-hospital.onrender.com',
 ]
 
 
