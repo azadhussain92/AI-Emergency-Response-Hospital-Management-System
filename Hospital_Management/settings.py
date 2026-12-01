@@ -109,6 +109,10 @@ DATABASES = {
         'PORT': os.environ.get('DB_PORT', '4000'),
         'OPTIONS': {
         'charset': 'utf8mb4',
+        'ssl_mode': 'VERIFY_IDENTITY',
+        'ssl': {
+            'ca': '/etc/ssl/certs/ca-certificates.crt',
+            },
         },
     }
 }
