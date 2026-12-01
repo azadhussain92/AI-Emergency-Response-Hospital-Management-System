@@ -108,7 +108,7 @@ DATABASES = {
         'HOST': os.environ.get('DB_HOST'),
         'PORT': os.environ.get('DB_PORT', '4000'),
         'OPTIONS': {
-            'charset': 'utf8mb4',
+        'charset': 'utf8mb4',
         },
     }
 }
